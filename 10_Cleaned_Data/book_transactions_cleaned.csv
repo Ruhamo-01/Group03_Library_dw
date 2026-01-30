@@ -1,0 +1,11 @@
+TransactionID,StudentID,BookISBN,CheckoutDate,ReturnDate,Department,BookCategory
+1001,STU-2024-001,97801,2024-01-15,2026-01-04,Computer Science,TextBook
+1002,STU-2024-002,975991,2024-02-15,2026-01-05,Computer Science,Research
+1003,STU-2024-003,1346991,2025-01-15,2026-01-01,Computer Science,TextBook
+1004,STU-2024-004,345991,2025-10-09,2026-01-07,Electronics,Fiction
+1005,STU-2024-005,80134,2023-01-16,2026-01-08,Computer Science,TextBook
+1006,STU-2024-006,134685,2024-01-16,2026-01-02,Computer Science,Research
+1007,STU-2024-007,346851,2026-12-12,2026-01-10,Computer Science,TextBook
+1008,STU-2024-008,3466771,2024-11-04,2026-01-03,Computer Science,TextBook
+1009,STU-2024-009,15991,2025-05-17,2026-01-12,Telecommunication,Reference
+10010,STU-2024-0010,1341,2026-01-04,2026-01-13,Civil Engineering ,Fiction

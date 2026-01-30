@@ -1,0 +1,16 @@
+ETL ERROR LOG SAMPLE
+
+Timestamp: 2026-01-28 10:14:32 Severity : WARNING Source :
+book_transactions_stg Issue : NULL StudentID detected Action : Record
+skipped and logged
+
+Timestamp: 2026-01-28 10:15:01 Severity : ERROR Source :
+digital_usage_stg Issue : Invalid Date format (31-13-2025) Action :
+Record rejected
+
+Timestamp: 2026-01-28 10:16:44 Severity : INFO Source :
+room_bookings_stg Issue : Duplicate booking record detected Action :
+Duplicate removed
+
+Timestamp: 2026-01-28 10:18:10 Severity : ERROR Source : ETL Job Issue :
+Database connection timeout Action : ETL aborted – retry scheduled

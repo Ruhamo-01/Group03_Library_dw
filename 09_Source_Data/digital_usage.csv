@@ -1,0 +1,11 @@
+Date,UserType,ResourceType,Faculty,DownloadCount,Duration_Minutes
+01/15/2024,Student,E-book,English,10,30
+ 2024-15-01,Grad Student,Journal,English,15,30
+ 2024-15-02,Student,Journal,English,6,40
+2024./15/02,Student,E-book,Engineering,5,30
+"Jan 14, 2025",Faculty,E-book,English,10,
+ 2024-15-05,Student,e-Book,Eng,5,30
+"Dec 23, 2025",faculty,E-book,Engineering,10,25
+ 2024-15-07,Grad Student,e-Book,English,4,30
+ 2024-15-08,Student,E-book,Eng,2,15
+ 2024-15-09,Grad Student,Journal,Engineering,10,30
