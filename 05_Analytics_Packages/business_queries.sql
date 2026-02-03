@@ -84,7 +84,7 @@ WHERE i.ItemType = 'Book'
 GROUP BY s.StudentID
 ORDER BY RankBooks;
 
--- 9. Cross-department comparison of digital downloads (matrix style)
+-- 9. Cross-department comparison of book downloads (matrix style)
 SELECT 
     i.ItemType,
     s.Department,
@@ -92,7 +92,7 @@ SELECT
 FROM fact_libraryusage f
 JOIN dim_student s ON f.StudentKey = s.StudentKey
 JOIN dim_item i ON f.ItemKey = i.ItemKey
-WHERE i.ItemType = 'Digital'
+WHERE i.ItemType = 'Book'
 GROUP BY i.ItemType, s.Department
 ORDER BY i.ItemType, s.Department;
 
